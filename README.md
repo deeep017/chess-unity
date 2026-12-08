@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/3b6a254e-f728-43ec-b180-cc21aa30a298
-
 # Chess | Board logic in Unity
 
 A chess prototype exploring board representation, piece movement and turn-based interaction.
@@ -11,6 +7,10 @@ A chess prototype exploring board representation, piece movement and turn-based 
 ![Gameplay preview](media/gameplay.png)
 
 ## Gameplay
+
+**Gameplay preview** (30-second excerpt; full recording linked below)
+
+https://github.com/user-attachments/assets/3b6a254e-f728-43ec-b180-cc21aa30a298
 
 - [Watch gameplay recording 1](media/gameplay-1.mp4)
 
