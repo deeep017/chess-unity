@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 93bb611fd8af4a649a5b3a027c8cf119
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - chesspiece: {fileID: 7014338926583095900, guid: 7f485fbd87f648b44b30fff8e32cd188, type: 3}
+  - white_queen: {fileID: 21300000, guid: 5d3f0d30569672b41a97a93e6f675611, type: 3}
+  - black_queen: {fileID: 21300000, guid: 96a798bb0cb61ea46a7ccee87216ca86, type: 3}
+  - black_knight: {fileID: 21300000, guid: 5fad01bd84b239147baf60f6fe01d76f, type: 3}
+  - white_knight: {fileID: 21300000, guid: ccd0e258bf9e8254d899deb89d2eed14, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

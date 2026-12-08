@@ -1,0 +1,2 @@
+media/*.mp4 filter=lfs diff=lfs merge=lfs -text
+"Assets/Chess Set/Chess Set.fbx" filter=lfs diff=lfs merge=lfs -text
